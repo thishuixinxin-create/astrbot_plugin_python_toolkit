@@ -1,0 +1,10 @@
+name: astrbot_plugin_python_toolkit
+desc: Python dev toolkit - mypy/black/isort/ruff/pytest-cov/pre-commit LLM tools
+author: GreyHeart
+version: 1.0.0
+tags:
+  - python
+  - devtools
+  - type-check
+  - format
+  - lint
